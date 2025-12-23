@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🌦️ Weather Dashboard</h1>
+
+    <form id="searchForm">
+      <label for="cityInput" class="sr-only">Enter City</label>
+      <input type="text" id="cityInput" placeholder="Enter city name" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <button id="saveFav">⭐ Save Favorite</button>
+    <div id="favorites"></div>
+
+
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="error" class="error"></div>
+
+    <section id="currentWeather"></section>
+    <section id="forecast" class="forecast"></section>
+  </main>
+  <br/><br/><br/>
+
+  <button id="geoBtn">📍 My Location</button>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
